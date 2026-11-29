@@ -1,0 +1,29 @@
+{
+    "Goalkeeper": {
+        "checkpoints": [
+            {
+                "steps": 200012,
+                "file_path": "results\\Goalkeeper_Run02\\Goalkeeper\\Goalkeeper-200012.onnx",
+                "reward": 0.14285714285714285,
+                "creation_time": 1795963954.2068286,
+                "auxillary_file_paths": [
+                    "results\\Goalkeeper_Run02\\Goalkeeper\\Goalkeeper-200012.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200012,
+            "file_path": "results\\Goalkeeper_Run02\\Goalkeeper.onnx",
+            "reward": 0.14285714285714285,
+            "creation_time": 1795963954.2068286,
+            "auxillary_file_paths": [
+                "results\\Goalkeeper_Run02\\Goalkeeper\\Goalkeeper-200012.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}
